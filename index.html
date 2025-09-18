@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bulli Sot · DVC Course Jump Page</title>
+<style>
+  body {
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#2196F3;
+  }
+  .container {
+    display: grid;
+    grid-template-areas:
+      "header header"
+      "menu content"
+      "footer footer";
+    grid-template-columns: 1fr 3fr;
+    gap: 5px;
+    padding: 5px;
+  }
+  .container > div {
+    background:#fff;
+    padding: 10px;
+  }
+  .header { grid-area: header; text-align:center; }
+  .menu { grid-area: menu; }
+  .content { grid-area: content; }
+  .footer { grid-area: footer; text-align:center; font-size:14px; }
+  .menu a { display:block; margin:6px 0; color:#2196F3; text-decoration:none; }
+  .menu a:hover { text-decoration:underline; }
+  .card {
+    border:1px solid #ddd;
+    padding:10px;
+    margin-bottom:10px;
+  }
+  .card h3 { margin:0 0 6px; font-size:16px; }
+  .card p { margin:4px 0; font-size:14px; }
+  .links a {
+    display:inline-block;
+    margin-right:8px;
+    padding:4px 8px;
+    border:1px solid #2196F3;
+    border-radius:4px;
+    text-decoration:none;
+    font-size:13px;
+    color:#2196F3;
+  }
+  .links a:hover { background:#2196F3; color:#fff; }
+  @media(max-width:700px){
+    .container { grid-template-areas:
+      "header"
+      "menu"
+      "content"
+      "footer";
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="header">
+    <h2>Bulli Sot · DVC Jump Page (Fall 2025)</h2>
+    <p><a href="https://github.com/Khmerxbxboi" target="_blank">@Khmerxbxboi</a></p>
+  </div>
+
+  <div class="menu">
+    <h3>Menu</h3>
+    <a href="#projects">Projects</a>
+    <a href="#labs">Labs</a>
+    <a href="#refs">References</a>
+  </div>
+
+  <div class="content">
+    <h3 id="projects">Projects</h3>
+    <div class="card">
+      <h3>Course Jump Page (this site)</h3>
+      <p>Due: 2025-09-24 · Status: In Progress</p>
+      <p>Landing page for all course work. Week 3 repo → Week 16 professional page.</p>
+      <div class="links">
+        <a href="https://github.com/Khmerxbxboi/dvc-jump-page" target="_blank">Repo</a>
+        <a href="https://khmerxbxboi.github.io/dvc-jump-page/" target="_blank">Live</a>
+      </div>
+    </div>
+    <div class="card">
+      <h3>GitHub Account Setup</h3>
+      <p>Due: 2025-09-17 · Status: Complete</p>
+      <p>Created GitHub account and profile.</p>
+      <div class="links">
+        <a href="https://github.com/Khmerxbxboi" target="_blank">Repo</a>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Interaction Design: Drone Encounter Study</h3>
+      <p>Due: 2025-09-20 · Status: Assigned</p>
+      <p>Drone-mediated interaction analysis in East Oakland.</p>
+      <div class="links">
+        <a href="https://github.com/Khmerxbxboi/drone-interaction-study" target="_blank">Repo</a>
+      </div>
+    </div>
+
+    <h3 id="labs">Labs</h3>
+    <div class="card">
+      <h3>p5.js Warm-Up (5 MCQs)</h3>
+      <p>Due: 2025-09-15 · Status: Complete</p>
+      <p>Basic multiple-choice questions to refresh p5.js.</p>
+      <div class="links">
+        <a href="https://github.com/Khmerxbxboi/p5js-warmup" target="_blank">Repo</a>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Lab 1 – CSS Layout with Flexbox & Grid</h3>
+      <p>Due: 2025-09-10 · Status: Complete</p>
+      <p>Practice lab using modern CSS layout systems.</p>
+      <div class="links">
+        <a href="https://github.com/Khmerxbxboi/Lab-1-CSS-Layout-with-Flexbox-and-Grid---Fall-2025" target="_blank">Repo</a>
+        <a href="https://khmerxbxboi.github.io/Lab-1-CSS-Layout-with-Flexbox-and-Grid---Fall-2025/" target="_blank">Live</a>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Lab 2 – Transitions & Animations with p5.js</h3>
+      <p>Due: 2025-09-12 · Status: Complete</p>
+      <p>Experiment with CSS transitions and p5.js animations.</p>
+      <div class="links">
+        <a href="https://github.com/Khmerxbxboi/Lab-2-Transitions-Animations-with-p5.js" target="_blank">Repo</a>
+        <a href="https://khmerxbxboi.github.io/Lab-2-Transitions-Animations-with-p5.js/" target="_blank">Live</a>
+      </div>
+    </div>
+
+    <h3 id="refs">References</h3>
+    <p style="font-size:14px; color:#555;">
+      • Aston Martin Official Site – <a href="https://www.astonmartin.com/en-us" target="_blank">astonmartin.com</a><br>
+      • W3Schools HTML & CSS – <a href="https://www.w3schools.com/" target="_blank">w3schools.com</a><br>
+      • MDN Web Docs – <a href="https://developer.mozilla.org/" target="_blank">developer.mozilla.org</a>
+    </p>
+  </div>
+
+  <div class="footer">
+    <p>© 2025 Bulli Sot · All Rights Reserved</p>
+  </div>
+</div>
+
+</body>
+</html>
